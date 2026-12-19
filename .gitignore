@@ -1,0 +1,5 @@
+# Local runtime files and caches are stored outside the repository.
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

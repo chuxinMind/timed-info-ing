@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "timed-info-ing",
+  "name": "定时信息ING",
+  "author": "Local",
+  "description": "按当前 QQ 的群聊、支持多图/图文模板和独立定时发送组，定时向指定 QQ 群发送消息",
+  "version": "1.1.0",
+  "minSnowLora": "0.3.0",
+  "rules": [
+    { "name": "timed-info-ing", "title_contains": "QQ", "script": "main.js", "enabled": true },
+    { "name": "timed-info-ing-settings", "title_contains": "设置", "script": "main.js", "enabled": true }
+  ]
+}
